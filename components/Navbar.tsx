@@ -1,9 +1,20 @@
+/*
+ * Name: Jaeryn Franco
+ * Date: November 28, 2026
+ * Program: IMR Movies Navbar component
+ * Description: This component is the navigation bar shown at the top of every page.
+ * Input: it reads the list of pages from the navData array (Home, Add Movies, Edit Movies).
+ * Processing: it loops over navData and creates a Next.js Link for each page so navigation happens
+ * without a full page reload.
+ * Output: it renders the IMR logo link and a row of navigation links that stacks on small screens.
+ */
 import Link from "next/link";
+
 
 const navData = [
     {url: "/", text: "Home"},
-    //{url: "/add", text: "Add Movies"},
-    //{url: "/edit", text: "Edit Movies"},
+    {url: "/add", text: "Add Movies"},
+    {url: "/edit", text: "Edit Movies"},
 ];
 
 const Navbar = () => {
@@ -15,6 +26,7 @@ const Navbar = () => {
                         IMR
                     </Link>
                 </div>
+                {/* Navigation links */}
                 <nav className="grid w-full grid-cols-3 gap-1 sm:flex sm:w-auto sm:gap-2">
                     {
                         navData.map((nav) => (
