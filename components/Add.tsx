@@ -10,7 +10,7 @@
  * Output: it renders the Add Movie button and, when open, the movie form.
  */
 import MovieForm from "@/components/MovieForm";
-import { Movie } from "@/data/movies";
+import { Movie } from "@/type/movies";
 
 interface AddProps {
     showForm: boolean;

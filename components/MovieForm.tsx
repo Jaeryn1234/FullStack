@@ -16,7 +16,7 @@ import { useState } from "react";
 import { useForm, SubmitHandler } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { movieSchema, MovieZodForm } from "@/schemas/movies";
-import { Movie } from "@/data/movies";
+import { Movie } from "@/type/movies";
 
 interface MovieFormProps {
     movie?: Movie;                   // given when editing, left out when adding

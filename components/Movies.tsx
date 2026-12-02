@@ -15,7 +15,7 @@
 
 import { useState, useEffect } from "react";
 import MovieForm from "@/components/MovieForm";
-import { Movie } from "@/data/movies";
+import { Movie } from "@/type/movies";
 
 interface MoviesProp {
     refresh: boolean;
