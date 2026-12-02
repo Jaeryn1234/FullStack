@@ -12,7 +12,7 @@
 
 import { useState } from "react";
 import Movies from "@/components/Movies";
-import Header from "@/components/Header";
+import Hero from "@/components/Hero";
 import Add from "@/components/Add";
 
 const Home = () => {
@@ -23,7 +23,7 @@ const Home = () => {
    
     return (
         <div className="mx-auto max-w-5xl">
-            <Header />
+            <Hero title = "IMR Movie Database" subtitle = "Browse, add and edit movies" />
 
             {/* Add Movie button + form */}
             <Add

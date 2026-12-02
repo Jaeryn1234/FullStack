@@ -12,7 +12,7 @@
 "use client";
 
 import { useState } from "react";
-import Header from "@/components/Header";
+import Header from "@/components/Hero";
 import Add from "@/components/Add";
 
 const AddPage = () => {

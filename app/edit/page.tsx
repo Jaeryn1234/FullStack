@@ -10,13 +10,13 @@
  * Output: the movie grid is shown and updates immediately with the edited details or without the deleted movie.
  */
 import Movies from "@/components/Movies";
-import Header from "@/components/Header";
+import Hero from "@/components/Hero";
 
 const EditPage = () => {
     // ----- Render -----
     return (
         <div className="mx-auto max-w-5xl">
-            <Header title="Edit Movies" subtitle="Click Edit on a movie to update its details" />
+            <Hero title="Edit Movies" subtitle="Click Edit on a movie to update its details" />
 
             {/* Movie list with Edit / Delete buttons (refresh never changes here) */}
             <Movies refresh={false} />
