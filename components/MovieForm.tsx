@@ -98,7 +98,7 @@ const MovieForm = ({ movie, onSave, onHide }: MovieFormProps) => {
                 <label className={labelClass}>Picture Link (optional)</label>
                 <input
                     type="text"
-                    placeholder="https://example.com/poster.jpg or /posters/movie.jpg"
+                    placeholder="https://example.com/poster.jpg"
                     {...register("image_url")}
                     className={fieldClass}
                 />
